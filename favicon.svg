@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- History of Haiti — simplified flag mark (blue over red, white centre panel, palm hint) -->
+  <rect x="0.5" y="0.5" width="31" height="31" rx="5" fill="#ffffff"/>
+  <rect x="1" y="1" width="30" height="15" fill="#00209f"/>
+  <rect x="1" y="16" width="30" height="15" fill="#d21034"/>
+  <rect x="11" y="11" width="10" height="10" fill="#ffffff"/>
+  <rect x="15.6" y="14" width="0.8" height="6" fill="#603c20"/>
+  <ellipse cx="13.5" cy="14.5" rx="1.8" ry="1.4" fill="#006e32"/>
+  <ellipse cx="18.5" cy="14.5" rx="1.8" ry="1.4" fill="#006e32"/>
+  <ellipse cx="16" cy="12.5" rx="1.8" ry="1.4" fill="#006e32"/>
+</svg>
